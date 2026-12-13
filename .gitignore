@@ -1,0 +1,15 @@
+# secrets
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated
+simulation_results.csv
+
+# history & reports
+solar_history.db
+.pytest_cache/

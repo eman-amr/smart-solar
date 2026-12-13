@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+plotly
+requests
+fpdf2
+pytest
+tomli; python_version < "3.11"
